@@ -1,0 +1,5 @@
+build/
+*.uf2
+*.o
+firmware/tests/a.out
+firmware/tests/test_fw
